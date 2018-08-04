@@ -3,6 +3,6 @@
 ## Dot product 
 <img src="https://github.com/vincentbonnetcg/Numerical-Bric-a-Brac/blob/master/cheatsheet/dotproduct_derivatives.png" width="75%" height="75%" title="dot product derivatives">
 
-## Norm vector
+## Vector norm
 <img src="https://github.com/vincentbonnetcg/Numerical-Bric-a-Brac/blob/master/cheatsheet/vectornorm_derivative.png" width="75%" height="75%" title="vector norm derivative">
 
