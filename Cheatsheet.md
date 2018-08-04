@@ -1,5 +1,8 @@
 # Differentiations
 
 ## Dot product 
-<a href="url"><img src="https://github.com/vincentbonnetcg/Numerical-Bric-a-Brac/blob/master/cheatsheet/dotproduct_derivative.png" align="left" height="75%" width="75%" ></a>
+<img src="https://github.com/vincentbonnetcg/Numerical-Bric-a-Brac/blob/master/cheatsheet/dotproduct_derivatives.png" width="75%" height="75%" title="dot product derivatives">
+
+## Norm vector
+<img src="https://github.com/vincentbonnetcg/Numerical-Bric-a-Brac/blob/master/cheatsheet/vectornorm_derivative.png" width="75%" height="75%" title="vector norm derivative">
 
