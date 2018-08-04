@@ -1,4 +1,4 @@
-# Differentiations
+# Differentiation of ...
 
 ## Dot product 
 <img src="https://github.com/vincentbonnetcg/Numerical-Bric-a-Brac/blob/master/cheatsheet/dotproduct_derivatives.png" width="75%" height="75%" title="dot product derivatives">
