@@ -8,4 +8,5 @@
 
 # Differentiation of vector-valued function
 
-TODO
+## Normalize vector
+<img src="https://github.com/vincentbonnetcg/Numerical-Bric-a-Brac/blob/master/cheatsheet/normalizevector_derivative.png" width="75%" height="75%" title="normalize derivative">
