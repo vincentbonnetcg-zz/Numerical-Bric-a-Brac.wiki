@@ -16,4 +16,8 @@ Useful python packages
 * **Mayavi:** 3D scientific data visualization and plotting in Python
 
 ## Others
-scikit-image, scikit-learn, TensorFlow
+scikit-image, scikit-learn
+Machine Learning : 
+* Theano is a framework for machine, developed University of Montreal
+* Torch : machine learning library
+* TensorFlow : From Google. 
