@@ -16,4 +16,4 @@ Useful python packages
 * **Mayavi:** 3D scientific data visualization and plotting in Python
 
 ## Others
-scikit-image, scikit-learn
+scikit-image, scikit-learn, TensorFlow
