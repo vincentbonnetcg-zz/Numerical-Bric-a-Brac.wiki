@@ -17,7 +17,7 @@ Useful python packages
 
 ## Machine Learning
 * **TensorFlow:** Developed by Google and by far the most popular library.
-* **Theano** is a framework for machine learning, developed University of Montreal.
+* **Theano:** is a framework for machine learning, developed University of Montreal.
 * **Torch:** is a library used by the Facebook AI Research Group. 
 * **Keras:**  an open source neural network library written in Python. It is capable of running on top of TensorFlow or Theano
 
