@@ -12,4 +12,4 @@ Constraint Derivatives useful for constrained optimizations.
 
 #### Distance Derivatives
 
-TODO
+<img src="https://github.com/vincentbonnetcg/Numerical-Bric-a-Brac/blob/master/img/wiki/constraint_distance_derivative.png" title="constraint distance derivative">
