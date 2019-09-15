@@ -2,6 +2,7 @@ Useful python packages
 
 ## IDE
 * **Spyder :** A powerful interactive development environment for the Python language with advanced editing, interactive testing, debugging and introspection features
+* **JupyterLab :** JupyterLab is the next-generation web-based user interface for Project Jupyter
 
 ## Computations
 * **Numpy :** Multi-dimensional arrays and matrices, along with high-level mathematical functions to operate on these arrays.
@@ -10,6 +11,7 @@ Useful python packages
 * **Cython :** Give C-like performance with code that is written mostly in Python.
 * **PyPy :** PyPy is a fast, compliant alternative implementation of the Python language.
 * **Panda :** Pandas is one of the most widely used python libraries in data science. Pandas is build on Numpy and Matplot.
+* **NumExpr :** Supplies routines for the fast evaluation of array expressions elementwise by using a vector-based virtual machine.
 
 ## Visualizations
 * **Matplotlib:** It is a plotting library for the Python
